@@ -1,0 +1,20 @@
+Audio file: data/voice_dataset/voice dataset/awadhi voice/audio (1).wav
+Awadhi transcription: ब्याह के रेसम के पूँश था गर मालीक उठावाते हैं और सारा करचा उनहीं उठावाते हैं अब एक जीमाद बाई भाप चाचा दादा बाभा अबाजे रहान साभ मलड़ ब्याते हैं
+English translation: It was the custom of marriage that the groom's family would bear all the expenses. Now, a young woman, her maternal uncle, paternal uncle, grandfather, and father are all living together and sharing the expenses.
+------------------------------------------------------------
+
+Audio file: data/voice_dataset/voice dataset/awadhi voice/audio (2).wav
+Awadhi transcription: ammentā ,ärRAVOR
+English translation: ammentā ,ärRAVOR
+------------------------------------------------------------
+
+Audio file: data/voice_dataset/voice dataset/awadhi voice/audio (3).wav
+Awadhi transcription: अम्रे ही लगक लगक खोजे के भी दिया है, लगक का ही रगा है
+English translation: We have also provided the search for the child. The child is the only one who is missing.
+------------------------------------------------------------
+
+Audio file: data/voice_dataset/voice dataset/awadhi voice/audio (4).wav
+Awadhi transcription: जेनम और नाम करन के रेसम महल्डी चावल सोप आग आज चीज लागता है
+English translation: The Resham Mahaldi rice soap from Janam and Naam Karan is still effective today.
+------------------------------------------------------------
+
